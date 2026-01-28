@@ -1,0 +1,22 @@
+% FEVER comparison table (standalone)
+\documentclass{article}
+\usepackage{booktabs}
+\usepackage[margin=1in]{geometry}
+\begin{document}
+
+\begin{table}[ht]
+\centering
+\caption{Agent Comparison on FEVER (100 samples)}
+\label{tab:fever-comparison}
+\begin{tabular}{lrrrrrr}
+	oprule
+Agent & Accuracy & Success Rate & Avg. Tool Calls & Avg. Time (s) & Avg. Reasoning Steps & Correct/Total \\
+\midrule
+Baseline & 1.00\% & 100.00\% & 0.00 & 0.92 & 1.00 & 1/100 \\
+CoT & 1.00\% & 100.00\% & 0.00 & 2.73 & 5.05 & 1/100 \\
+ReAct & 0.00\% & 69.00\% & 2.89 & 4.76 & 3.61 & 0/100 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}
